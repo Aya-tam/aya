@@ -1,3 +1,9 @@
+**Metafoor**
+<img width="2288" height="1644" alt="Metafoor 1" src="https://github.com/user-attachments/assets/9589022c-3a88-476b-b73f-38e59c5b4461" />
+<img width="418" height="556" alt="Screenshot 2026-11-30 at 17 38 11" src="https://github.com/user-attachments/assets/e504813d-a8d7-4322-b34d-08ce3168db22" />
+<img width="860" height="555" alt="Screenshot 2026-11-30 at 17 37 57" src="https://github.com/user-attachments/assets/1b369ad9-2f68-4b57-9824-ea21f5224dc8" />
+
+
 <img width="1366" height="768" alt="4" src="https://github.com/user-attachments/assets/8a817a0f-448d-4ff8-b515-8cc4181a1e19" />
 <img width="1366" height="768" alt="3" src="https://github.com/user-attachments/assets/ee0fcdf3-9cdd-4b5c-a0d4-ffafde31644f" />
 <img width="1366" height="768" alt="2" src="https://github.com/user-attachments/assets/ddee2e80-b3c1-4282-9e52-a71751d9d714" />
