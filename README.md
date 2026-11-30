@@ -1,3 +1,21 @@
+**Checkout 30 nov**
+1. Wat zijn HTML landmark role elements?
+HTML landmark role elements zijn onderdelen van een website die de structuur duidelijk maken. Ze helpen bezoekers en vooral mensen die een screenreader gebruiken om makkelijker door een website te navigeren. Zoals: <header> <main>
+
+2. Wat zijn heading elementen en hoe horen deze 'genest' te worden?
+Heading elementen zijn koppen en titels op een website. Ze geven de structuur en hiërarchie van de inhoud aan.
+
+Er zijn zes niveaus, van <h1> tot en met <h6>. De <h1> is de belangrijkste titel en daarna volgen <h2>, <h3> enzovoort.
+
+3. Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
+Normaal gesproken klik ik vaak op 'Akkoord' zonder eerst de details te lezen. Ik wil snel verdergaan op de website en sta er niet altijd bij stil welke gegevens ik eigenlijk deel.
+
+Na het volgen van deze workshop ben ik me er meer bewust van geworden hoeveel gegevens websites verzamelen en met hoeveel bedrijven en partners ze deze kunnen delen. Ik heb geleerd dat er soms veel meer achter een simpele knop zoals 'Akkoord' zit.
+
+Ik denk dat ik voortaan beter op de details ga letten en vaker mijn eigen voorkeuren ga instellen in plaats van alles zomaar te accepteren.
+
+
+
 **Omgaan met data**
 <img width="3309" height="2339" alt="werkvel-s2-cookieconsent" src="https://github.com/user-attachments/assets/4fd0aaa4-6a07-467a-ab71-626e9cc94e0e" />
 
