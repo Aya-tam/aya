@@ -1,3 +1,7 @@
+**Omgaan met data**
+<img width="3309" height="2339" alt="werkvel-s2-cookieconsent" src="https://github.com/user-attachments/assets/4fd0aaa4-6a07-467a-ab71-626e9cc94e0e" />
+
+
 **HTML formulier**
 <img width="539" height="332" alt="Screenshot 2026-11-30 at 17 52 41" src="https://github.com/user-attachments/assets/aa26af9b-046d-4604-9666-9fe1a75f71f0" />
 <img width="451" height="297" alt="Screenshot 2026-11-30 at 17 52 25" src="https://github.com/user-attachments/assets/93f588e7-86c3-47ad-bf3e-9ad4f728e090" />
