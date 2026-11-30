@@ -1,3 +1,9 @@
+**HTML formulier**
+<img width="539" height="332" alt="Screenshot 2026-11-30 at 17 52 41" src="https://github.com/user-attachments/assets/aa26af9b-046d-4604-9666-9fe1a75f71f0" />
+<img width="451" height="297" alt="Screenshot 2026-11-30 at 17 52 25" src="https://github.com/user-attachments/assets/93f588e7-86c3-47ad-bf3e-9ad4f728e090" />
+<img width="668" height="143" alt="Screenshot 2026-11-30 at 17 52 13" src="https://github.com/user-attachments/assets/41453fb5-32cf-4e85-bca5-d7922d7241ec" />
+
+
 **Metafoor**
 <img width="2288" height="1644" alt="Metafoor 1" src="https://github.com/user-attachments/assets/9589022c-3a88-476b-b73f-38e59c5b4461" />
 <img width="418" height="556" alt="Screenshot 2026-11-30 at 17 38 11" src="https://github.com/user-attachments/assets/e504813d-a8d7-4322-b34d-08ce3168db22" />
