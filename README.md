@@ -1,11 +1,11 @@
 **Checkout 30 nov**
 1. Wat zijn HTML landmark role elements?
-HTML landmark role elements zijn onderdelen van een website die de structuur duidelijk maken. Ze helpen bezoekers en vooral mensen die een screenreader gebruiken om makkelijker door een website te navigeren. Zoals: <header> <main>
+HTML landmark role elements zijn onderdelen van een website die de structuur duidelijk maken. Ze helpen bezoekers en vooral mensen die een screenreader gebruiken om makkelijker door een website te navigeren. Zoals: header, main
 
 2. Wat zijn heading elementen en hoe horen deze 'genest' te worden?
 Heading elementen zijn koppen en titels op een website. Ze geven de structuur en hiërarchie van de inhoud aan.
 
-Er zijn zes niveaus, van <h1> tot en met <h6>. De <h1> is de belangrijkste titel en daarna volgen <h2>, <h3> enzovoort.
+Er zijn zes niveaus, van h1 tot en met h6. De <h1> is de belangrijkste titel en daarna volgen h2, h3 enzovoort.
 
 3. Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.
 Normaal gesproken klik ik vaak op 'Akkoord' zonder eerst de details te lezen. Ik wil snel verdergaan op de website en sta er niet altijd bij stil welke gegevens ik eigenlijk deel.
