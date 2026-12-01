@@ -1,3 +1,7 @@
+**Practicum Formulieren**
+<img width="582" height="392" alt="Screenshot 2026-12-01 at 17 28 44" src="https://github.com/user-attachments/assets/e9228e21-28b6-4af7-bae3-f57a883b0c33" />
+
+
 **Checkout 30 nov**
 1. Wat zijn HTML landmark role elements?
 HTML landmark role elements zijn onderdelen van een website die de structuur duidelijk maken. Ze helpen bezoekers en vooral mensen die een screenreader gebruiken om makkelijker door een website te navigeren. Zoals: header, main
