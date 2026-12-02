@@ -1,14 +1,7 @@
 **Werken met alleen-het-toetsenbord en screenreader**
 <img width="1470" height="956" alt="Scherm_afbeelding 2026-12-02 om 11 08 12" src="https://github.com/user-attachments/assets/d9aa34c7-e7de-4ca6-8b96-6886a5d7fb1d" />
-[command]+[F5] 	VoiceOver aanzetten/uitzetten
-[control]+[option]+[A]	de hele website voorlezen
-[control]	shut up!!!
-[control]+[option]+[U]	open lijst met headings, links, formelementen
-↳ [←][→]	wissel tussen de lijsten
-↳ [↓][↑]	op en neer in een lijst
-[control]+[option]+[command]+[←][→]	selecteer een categorie in de rotor
-↳ [↓][↑]	op en neer in een rotor categorie
-[control]+[option]+[←][→]	door alle elementen in de website navigeren
+<img width="1796" height="1129" alt="CamScanner 02-12-2026 11 23_1" src="https://github.com/user-attachments/assets/81b507d8-cc96-4a6b-9f04-997929f6feb7" />
+
 Het was wel moelijke om te navigeren en dingen te selecteren, vooral dat we de dag naar morgen moeten veranderen, was het wel moeilijk, uiteindelijk lukt het wel.
 
 **02-12 Dark Pattern Wireflow**
