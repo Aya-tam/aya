@@ -1,14 +1,14 @@
 **Checkout**
 
-1-Wat is een wireflow en wat heb je er aan? Wireflow is een layout schets die laat zien de stappen die de gebruiker moet nemen om iets te doen.
+1-Wat is een wireflow en wat heb je er aan? Een wireflow is een schets van een layout die laat zien welke stappen de gebruiker moet nemen om iets te doen.
 2-Wat zijn dark UX patterns? Geef drie voorbeelden... Forced action, Fake social proof en Roach Motel
-3-Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component? Je moet dat toegankelijk voor iedereen maken, ook voor blinde en doofe mensen. Met screenreader en shortcuts van toetsenboard kan het toegankelijk zijn voor deze mensen.
+3-Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component? Je moet ervoor zorgen dat het toegankelijk is voor iedereen, ook voor blinde en dove mensen. Je kunt bijvoorbeeld rekening houden met screenreaders en sneltoetsen op het toetsenbord, zodat ook mensen met een beperking de component goed kunnen gebruiken.
 
 **Werken met alleen-het-toetsenbord en screenreader**
 <img width="1470" height="956" alt="Scherm_afbeelding 2026-12-02 om 11 08 12" src="https://github.com/user-attachments/assets/d9aa34c7-e7de-4ca6-8b96-6886a5d7fb1d" />
 <img width="1796" height="1129" alt="CamScanner 02-12-2026 11 23_1" src="https://github.com/user-attachments/assets/81b507d8-cc96-4a6b-9f04-997929f6feb7" />
 
-Het was wel moelijke om te navigeren en dingen te selecteren, vooral dat we de dag naar morgen moeten veranderen, was het wel moeilijk, uiteindelijk lukt het wel.
+Het was best moeilijk om te navigeren en dingen te selecteren. Vooral het aanpassen van de dag naar morgen was lastig. Uiteindelijk is het wel gelukt!
 
 **02-12 Dark Pattern Wireflow**
 <img width="2184" height="798" alt="CamScanner 02-12-2026 09 39(1)_1" src="https://github.com/user-attachments/assets/16013159-97f6-4ad2-915d-16194299ddcb" />
