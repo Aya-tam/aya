@@ -1,3 +1,9 @@
+**Practicum Responsive grid + Grid-areas**
+<img width="1437" height="691" alt="Screenshot 2026-12-02 at 20 26 12" src="https://github.com/user-attachments/assets/109f4e3e-aa2a-4e8e-9c6a-b8d82ee25b97" />
+<img width="1440" height="688" alt="Screenshot 2026-12-02 at 20 15 22" src="https://github.com/user-attachments/assets/b8f3b73f-ffd7-460e-9751-13c4507a99df" />
+<img width="1439" height="703" alt="Screenshot 2026-12-02 at 20 03 04" src="https://github.com/user-attachments/assets/61422e2a-b704-4ded-8c74-84e784111a5c" />
+
+
 **Checkout**
 
 1-Wat is een wireflow en wat heb je er aan? Een wireflow is een schets van een layout die laat zien welke stappen de gebruiker moet nemen om iets te doen.
