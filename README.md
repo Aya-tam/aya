@@ -1,3 +1,8 @@
+**02-12 Dark Pattern Wireflow**
+<img width="2184" height="798" alt="CamScanner 02-12-2026 09 39(1)_1" src="https://github.com/user-attachments/assets/16013159-97f6-4ad2-915d-16194299ddcb" />
+<img width="2684" height="2116" alt="CamScanner 02-12-2026 09 39_1" src="https://github.com/user-attachments/assets/19b70dcf-c81a-42b8-9a28-488a2790dae2" />
+
+
 **Practicum Formulieren**
 <img width="582" height="392" alt="Screenshot 2026-12-01 at 17 28 44" src="https://github.com/user-attachments/assets/e9228e21-28b6-4af7-bae3-f57a883b0c33" />
 
