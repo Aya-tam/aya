@@ -1,4 +1,5 @@
 **Checkout**
+
 1-Wat is een wireflow en wat heb je er aan? Wireflow is een layout schets die laat zien de stappen die de gebruiker moet nemen om iets te doen.
 2-Wat zijn dark UX patterns? Geef drie voorbeelden... Forced action, Fake social proof en Roach Motel
 3-Waar moet je als ontwerper rekening mee houden bij het maken van een human consent component? Je moet dat toegankelijk voor iedereen maken, ook voor blinde en doofe mensen. Met screenreader en shortcuts van toetsenboard kan het toegankelijk zijn voor deze mensen.
