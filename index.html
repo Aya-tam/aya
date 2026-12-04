@@ -38,7 +38,7 @@
         <img src="images/Schilderij 4.jpg" alt="Roze horizon" />
         <img src="images/Schilderij 5.jpg" alt="De magie van Damascus" />
       </section>
-      <div class="floor"></div>
+      <div class="wall-bottom"></div>
       <article>
         <h2>Schilderijen</h2>
 
@@ -52,6 +52,34 @@
       </article>
     </main>
 
-    <footer></footer>
+    <footer>
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input
+          type="hidden"
+          name="access_key"
+          value="f4963e03-22ee-4f1b-a719-dd5efab79f85"
+        />
+        <input type="text" name="name" required />
+        <input type="email" name="email" required />
+        <label>
+          <textarea name="message" required></textarea>
+        </label>
+        <label>
+          <input type="checkbox" />
+          Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je ook maar
+          wil voor welke prijs dan ook, voor altijd.
+        </label>
+        <label>
+          <input type="checkbox" checked />
+          Ik heb datgene wat hierboven staat bij volle bewustzijn gelezen.
+        </label>
+        <button type="submit">Submit</button>
+        <input
+          type="hidden"
+          name="apikey"
+          value="f4963e03-22ee-4f1b-a719-dd5efab79f85"
+        />
+      </form>
+    </footer>
   </body>
 </html>

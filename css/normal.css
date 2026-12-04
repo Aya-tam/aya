@@ -18,6 +18,11 @@ html {
   --background: ;
   --color: ;
   --floor: ;
+  font-family: system-ui;
+  --bg-invalid: lightpink;
+  --bg-valid: yellow;
+  --highlight-valid: green;
+  --highlight-invalid: deeppink;
 }
 @media (prefers-color-scheme: dark) {
   html {
@@ -70,15 +75,79 @@ body {
   background-color: var(--background);
   color: var(--color);
   background-image: light-dark(
-    url(../images/achtergrond-light.jpg),
-    url(../images/achetrgrond-donker2.png)
+    url(../images/licht-achter2.png),
+    url(../images/dark-achter.png)
   );
-  background-size: cover;
+  min-height: 100vh;
+  background-size: contain;
+  max-width: 100%;
 }
 
-.floor {
-  height: 300px;
-  background-color: var(--floor);
+.wall-bottom {
+  width: 100%;
+  height: 220px;
+  background-image: url("../images/wall-bottom.png");
+  background-size: auto 100%;
+  background-position: bottom;
+  background-repeat: repeat-x;
+}
+form {
+  max-width: 30em;
+}
+label {
+  display: grid;
+}
+label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+}
+input,
+textarea {
+  font: inherit;
+  border: 1px solid var(--highlight-invalid);
+}
+fieldset {
+  border: none;
+  padding: 1em;
+  background: var(--bg-invalid);
+  margin-block-end: 1em;
+}
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+input:hover,
+:state textarea:hover button:hover {
+  outline: 0.2em solid var(--highlight-invalid);
+  outline-offset: 0.2em;
+}
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+fieldset:valid {
+  background: var(--bg-valid);
 }
 
 /**************************
