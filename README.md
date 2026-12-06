@@ -1,3 +1,19 @@
+Ik wilde graag Arabische kalligrafie in de achtergrond verwerken, maar ik wist eerst niet goed hoe ik dat moest aanpakken. Ik wilde namelijk niet zomaar een bestaande afbeelding gebruiken, maar juist mijn eigen kalligrafie maken. Daarom heb ik uiteindelijk op de iPad zelf Arabische kalligrafie getekend, helemaal met de hand. Zo kon ik iets persoonlijks en eigens aan mijn ontwerp toevoegen.
+betekenis: "Dompel jezelf onder in wat je liefhebt en je zult genezen zonder dat je het doorhebt.
+Het is een Arabische uitspraak die laat zien hoe passie, creativiteit en liefde voor wat je doet kunnen bijdragen aan innerlijke rust en heling."<img width="5712" height="3213" alt="IMG_9761" src="https://github.com/user-attachments/assets/428c5251-cd86-4aae-85be-6e5193162d57" />
+<img width="5712" height="3213" alt="IMG_9760" src="https://github.com/user-attachments/assets/a75defd6-e61e-4bf4-9411-8fdc7feab0be" />
+
+
+
+
+Na de feedback van mijn docent heb ik besloten om echt op zoek te gaan naar mijn eigen stijl. Wat vind ik leuk? Wat spreekt mij aan? Welke uitstraling past bij mij?
+
+Daarom heb ik een nieuw moodboard gemaakt met dingen die ik zelf mooi vind en die mij echt aanspreken.
+
+**moodboard**
+<img width="1366" height="768" alt="moodboard" src="https://github.com/user-attachments/assets/7a5fcca1-6e15-4763-a36f-aa8d9e32501c" />
+
+
 **Practicum Position+dialogs**
 <img width="1440" height="777" alt="Screenshot 2026-12-06 at 20 32 08" src="https://github.com/user-attachments/assets/d5a7d301-e26a-436c-ac88-7a1f7b7d574f" />
 <img width="1440" height="775" alt="Screenshot 2026-12-06 at 20 10 40" src="https://github.com/user-attachments/assets/05e3af86-9f5a-427e-a28e-5288be821a6f" />
