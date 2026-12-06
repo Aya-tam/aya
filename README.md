@@ -1,3 +1,9 @@
+**Practicum Position+dialogs**
+<img width="1440" height="777" alt="Screenshot 2026-12-06 at 20 32 08" src="https://github.com/user-attachments/assets/d5a7d301-e26a-436c-ac88-7a1f7b7d574f" />
+<img width="1440" height="775" alt="Screenshot 2026-12-06 at 20 10 40" src="https://github.com/user-attachments/assets/05e3af86-9f5a-427e-a28e-5288be821a6f" />
+<img width="1440" height="778" alt="Screenshot 2026-12-06 at 19 59 34" src="https://github.com/user-attachments/assets/7478ea8c-f7e5-48f0-baf5-ca4fc7867344" />
+
+
 **Chekout**
 1-Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?
 HTML validatie is een website die je HTML code controleert en eventuele fouten laat zien. Het is belangrijk, omdat je zo kunt zien of er fouten in je code zitten. Ik heb dit uitgevoerd door mijn websitelink te kopiëren en op de validatiewebsite te plakken.
