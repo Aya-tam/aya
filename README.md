@@ -1,7 +1,13 @@
 **Chekout**
-1-Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd? HTML validatie is een website die je HTML code controleert en eventuele fouten laat zien. Het is belangrijk, omdat je zo kunt zien of er fouten in je code zitten. Ik heb dit uitgevoerd door mijn websitelink te kopiëren en op de validatiewebsite te plakken.
-2-Welke dingen vielen je op? Het viel mij op dat de validatiewebsite fouten kon vinden die ik zelf niet meteen zag.
-3-Welke feedback heb je ontvangen tijdens het gesprek met je docenten? Feedback van docenten:
+1-Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?
+HTML validatie is een website die je HTML code controleert en eventuele fouten laat zien. Het is belangrijk, omdat je zo kunt zien of er fouten in je code zitten. Ik heb dit uitgevoerd door mijn websitelink te kopiëren en op de validatiewebsite te plakken.
+
+2-Welke dingen vielen je op?
+Het viel mij op dat de validatiewebsite fouten kon vinden die ik zelf niet meteen zag.
+
+3-Welke feedback heb je ontvangen tijdens het gesprek met je docenten?
+
+Feedback van docenten:
 - Meer contrast toevoegen.
 - De vormgeving meer een geheel maken.
 - Een stukje tekst bij de schilderijen schrijven.
