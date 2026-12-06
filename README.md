@@ -1,3 +1,18 @@
+**Chekout**
+1-Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd? HTML validatie is een website die je HTML code controleert en eventuele fouten laat zien. Het is belangrijk, omdat je zo kunt zien of er fouten in je code zitten. Ik heb dit uitgevoerd door mijn websitelink te kopiëren en op de validatiewebsite te plakken.
+2-Welke dingen vielen je op? Het viel mij op dat de validatiewebsite fouten kon vinden die ik zelf niet meteen zag.
+3-Welke feedback heb je ontvangen tijdens het gesprek met je docenten? Feedback van docenten:
+- Meer contrast toevoegen.
+- De vormgeving meer een geheel maken.
+- Een stukje tekst bij de schilderijen schrijven.
+- De schilderijen opbouwen met article, h2, img en een alinea (p).
+- Een dialoogformulier toevoegen.
+- De achtergrond meer naar achteren plaatsen.
+- De vloer eventueel met een gradient vormgeven.
+Feedback van studenten met technische kennis:
+
+- De schilderijen alvast in kaders zetten voordat ik ze in mijn HTML plaats.
+
 **Practicum Responsive grid + Grid-areas**
 <img width="1437" height="691" alt="Screenshot 2026-12-02 at 20 26 12" src="https://github.com/user-attachments/assets/109f4e3e-aa2a-4e8e-9c6a-b8d82ee25b97" />
 <img width="1440" height="688" alt="Screenshot 2026-12-02 at 20 15 22" src="https://github.com/user-attachments/assets/b8f3b73f-ffd7-460e-9751-13c4507a99df" />
