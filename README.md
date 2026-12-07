@@ -1,3 +1,8 @@
+**Toetsenboard test**
+Tabben werkte goed, de structuur is duidelijk.
+<img width="1440" height="778" alt="Screenshot 2026-12-07 at 13 48 53" src="https://github.com/user-attachments/assets/d14d2b37-fd0e-43d3-82cb-552069da3b4a" />
+
+
 **Screenreader test**
 Uit de test kwam uit dat mijn website goed navigeert en de juiste structuur heeft.
 
