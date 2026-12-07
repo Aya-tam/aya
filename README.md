@@ -1,3 +1,4 @@
+<img width="3213" height="5712" alt="screenreadertest" src="https://github.com/user-attachments/assets/4569da5d-62b8-4532-bbb4-4ebe9c0a4d2c" />
 Ik wilde graag Arabische kalligrafie in de achtergrond verwerken, maar ik wist eerst niet goed hoe ik dat moest aanpakken. Ik wilde namelijk niet zomaar een bestaande afbeelding gebruiken, maar juist mijn eigen kalligrafie maken. Daarom heb ik uiteindelijk op de iPad zelf Arabische kalligrafie getekend, helemaal met de hand. Zo kon ik iets persoonlijks en eigens aan mijn ontwerp toevoegen.
 betekenis: "Dompel jezelf onder in wat je liefhebt en je zult genezen zonder dat je het doorhebt.
 Het is een Arabische uitspraak die laat zien hoe passie, creativiteit en liefde voor wat je doet kunnen bijdragen aan innerlijke rust en heling."<img width="5712" height="3213" alt="IMG_9761" src="https://github.com/user-attachments/assets/428c5251-cd86-4aae-85be-6e5193162d57" />
