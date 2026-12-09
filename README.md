@@ -1,3 +1,15 @@
+**07-12 Checkout**
+1-Waar staat WCAG en A11y voor?
+WCAG staat voor Web Content Accessibility Guidelines. Dit zijn richtlijnen om websites toegankelijk te maken voor iedereen.
+A11y: toegankelijkheid.
+2-Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?
+Ik vind een screenreader lastiger, omdat het iets nieuws voor mij is. Ik ben gewend om websites visueel te gebruiken en met mijn muis te bedienen. Ik moet nog oefenen met het navigeren door een website met een screenreader.
+
+3-Met welke beperking rekening houden vind je het meest lastig? 
+Vind je dat je beperkt wordt in wat je kunt ontwerpen?
+Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?
+Ik vind toegankelijkheid juist een goede manier van ontwerpen, omdat je dan echt voor iedereen ontwerpt en niet alleen voor een bepaalde groep mensen.
+
 **Toetsenboard test**
 Tabben werkte goed, de structuur is duidelijk.
 <img width="1440" height="778" alt="Screenshot 2026-12-07 at 13 48 53" src="https://github.com/user-attachments/assets/d14d2b37-fd0e-43d3-82cb-552069da3b4a" />
@@ -5,6 +17,10 @@ Tabben werkte goed, de structuur is duidelijk.
 
 **Screenreader test**
 Uit de test kwam uit dat mijn website goed navigeert en de juiste structuur heeft.
+
+**Bi-weekly Geek:**<img width="1179" height="880" alt="IMG_9780" src="https://github.com/user-attachments/assets/227d2096-6710-4134-9192-cb97db7b3b26" />
+<img width="1179" height="885" alt="IMG_9779" src="https://github.com/user-attachments/assets/e7e12ae9-e019-4af2-a4a2-bdb059c0349c" />
+
 
 <img width="3213" height="5712" alt="screenreadertest" src="https://github.com/user-attachments/assets/4569da5d-62b8-4532-bbb4-4ebe9c0a4d2c" />
 Ik wilde graag Arabische kalligrafie in de achtergrond verwerken, maar ik wist eerst niet goed hoe ik dat moest aanpakken. Ik wilde namelijk niet zomaar een bestaande afbeelding gebruiken, maar juist mijn eigen kalligrafie maken. Daarom heb ik uiteindelijk op de iPad zelf Arabische kalligrafie getekend, helemaal met de hand. Zo kon ik iets persoonlijks en eigens aan mijn ontwerp toevoegen.
@@ -235,6 +251,9 @@ Ja, het idee is leuk en verrassend. Er is zeker zin om dit ontwerp te maken!
 
 **Crazy 8** 
 <img width="3264" height="2420" alt="CamScanner 19-11-2026 19 06_1" src="https://github.com/user-attachments/assets/06e7324d-c7fb-4074-abc1-295aa98a42ed" />
+
+**Miro visual research link**
+https://miro.com/app/board/uXjVEPsd7bc=/?moveToWidget=3458764690736967020&cot=14
 
 **Practicum Light & Dark theme**
 <img width="1440" height="780" alt="Screenshot 2026-11-21 at 20 46 28" src="https://github.com/user-attachments/assets/e02390f4-279c-46af-be47-95c4d6b91d2f" />
