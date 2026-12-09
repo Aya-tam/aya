@@ -1,3 +1,8 @@
+**logo**
+<img width="2388" height="1668" alt="logo" src="https://github.com/user-attachments/assets/c55a1808-5266-415a-b82c-eae9123abb71" />
+Ik heb mijn logo zelf ontworpen. Het is gebaseerd op Arabische kalligrafie en bevat de tekst ‘Museum van Aya’. Ik heb hiervoor gekozen omdat het goed aansluit bij de stijl en uitstraling van mijn website.
+
+
 **07-12 Checkout**
 1-Waar staat WCAG en A11y voor?
 WCAG staat voor Web Content Accessibility Guidelines. Dit zijn richtlijnen om websites toegankelijk te maken voor iedereen.
