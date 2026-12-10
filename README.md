@@ -1,3 +1,8 @@
+**Skip link**
+<img width="1440" height="778" alt="Screenshot 2026-12-10 at 19 40 19" src="https://github.com/user-attachments/assets/86653355-22b1-46cf-8cb3-de6edb4e6723" />
+Bron: https://www.w3schools.com/accessibility/accessibility_skip_links.php
+
+
 **logo**
 <img width="2388" height="1668" alt="logo" src="https://github.com/user-attachments/assets/c55a1808-5266-415a-b82c-eae9123abb71" />
 Ik heb mijn logo zelf ontworpen. Het is gebaseerd op Arabische kalligrafie en bevat de tekst ‘Museum van Aya’. Ik heb hiervoor gekozen omdat het goed aansluit bij de stijl en uitstraling van mijn website.
