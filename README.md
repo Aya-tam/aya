@@ -1,3 +1,16 @@
+**Zelfgemaakte illustraties**
+<img width="2388" height="1668" alt="Naamloos - 10 december 2026 14 44 36" src="https://github.com/user-attachments/assets/165d5bee-7095-41e4-920d-ec4e28e1bb8f" />
+Dit is mijn idee: als iemand hierop klikt, kan diegene wisselen tussen de light mode en dark mode.
+
+<img width="2388" height="1668" alt="Naamloos - 9 december 2026 20 20 23 3" src="https://github.com/user-attachments/assets/ed3f4c41-088a-48f3-947d-90808051a4a5" />
+<img width="2388" height="1668" alt="Naamloos - 9 december 2026 20 20 23 2" src="https://github.com/user-attachments/assets/3a73e707-757a-4bdc-a29d-200416e4e368" />
+<img width="2388" height="1668" alt="Naamloos - 9 december 2026 21 15 42" src="https://github.com/user-attachments/assets/6decbf90-4876-4d90-99b1-2127737508bc" />
+<img width="2388" height="1668" alt="Naamloos - 9 december 2026 21 15 42 4" src="https://github.com/user-attachments/assets/e9e65f21-c5f7-4236-9472-d0462aa6ba18" />
+<img width="2388" height="1668" alt="Naamloos - 9 december 2026 21 15 42 3" src="https://github.com/user-attachments/assets/e640184b-18a1-49a0-93c3-ead4970e66aa" />
+<img width="2388" height="1668" alt="Naamloos - 9 december 2026 21 15 42 2" src="https://github.com/user-attachments/assets/eadbd696-f1ea-40c3-bcde-d7e81e3991d4" />
+<img width="2388" height="1668" alt="Naamloos - 9 december 2026 20 20 23" src="https://github.com/user-attachments/assets/2ab390d8-c941-4e51-9fe2-7591afefc075" />
+Dit is mijn idee om ook mensen toe te voegen die naar de schilderijen kijken of door het museum lopen.
+
 **Feedback van docenten**
 Je loopt goed op schema! We zijn benieuwd hoe het formulier uiteindelijk wordt. We zagen dat je nog geen labels hebt toegevoegd.
 
