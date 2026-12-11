@@ -1,3 +1,8 @@
+**Retrospect 2**
+Op de tekening is te zien hoe ik het vormgevingsproces en het ontdekken van mijn eigen stijl heb ervaren.
+<img width="2484" height="1784" alt="CamScanner 11-12-2026 11 42(1)_1" src="https://github.com/user-attachments/assets/783b4173-fa42-4b0a-88cb-4a7b45cbd7c4" />
+<img width="2628" height="1872" alt="CamScanner 11-12-2026 11 42_1" src="https://github.com/user-attachments/assets/3c2abc02-d107-4f0e-b4e6-9faa36291268" />
+<img width="2508" height="1772" alt="CamScanner 11-12-2026 11 41_1" src="https://github.com/user-attachments/assets/c684e1b5-2a6c-4dec-b089-da08fbbbeb63" />
 **Zelfgemaakte illustraties**
 <img width="2388" height="1668" alt="Naamloos - 10 december 2026 14 44 36" src="https://github.com/user-attachments/assets/165d5bee-7095-41e4-920d-ec4e28e1bb8f" />
 Dit is mijn idee: als iemand hierop klikt, kan diegene wisselen tussen de light mode en dark mode.
