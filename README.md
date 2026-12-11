@@ -1,3 +1,10 @@
+**Feedback van docenten**
+Je loopt goed op schema! We zijn benieuwd hoe het formulier uiteindelijk wordt. We zagen dat je nog geen labels hebt toegevoegd.
+
+**Zelf evaluatie**
+<img width="3084" height="2284" alt="CamScanner 11-12-2026 10 00_1" src="https://github.com/user-attachments/assets/1488b8a7-35b9-4b02-9459-23280ed8fe05" />
+
+
 **Skip link**
 <img width="1440" height="778" alt="Screenshot 2026-12-10 at 19 40 19" src="https://github.com/user-attachments/assets/86653355-22b1-46cf-8cb3-de6edb4e6723" />
 Bron: https://www.w3schools.com/accessibility/accessibility_skip_links.php
