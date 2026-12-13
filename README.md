@@ -1,3 +1,17 @@
+**Practicum toegankelijkheid**
+<img width="257" height="188" alt="Screenshot 2026-12-13 at 18 43 30" src="https://github.com/user-attachments/assets/89a5410f-8f67-48d4-b6a3-09c9f64125b7" />
+<img width="1145" height="628" alt="Screenshot 2026-12-13 at 18 40 01" src="https://github.com/user-attachments/assets/b4d33ff0-0e3c-4742-9a8e-b8aca7d15400" />
+<img width="1136" height="614" alt="Screenshot 2026-12-13 at 18 32 51" src="https://github.com/user-attachments/assets/f9870157-9b3c-4c52-8f6d-a3d37875e7e2" />
+<img width="1137" height="379" alt="Screenshot 2026-12-13 at 18 16 57" src="https://github.com/user-attachments/assets/94598c70-d531-4d8e-adcf-579e9924e859" />
+<img width="1138" height="390" alt="Screenshot 2026-12-13 at 18 11 06" src="https://github.com/user-attachments/assets/53d3d95f-627d-4381-a018-722edb008e49" />
+<img width="1125" height="386" alt="Screenshot 2026-12-13 at 18 09 00" src="https://github.com/user-attachments/assets/9d4fa345-4b53-44bf-baf6-bd8190f67dfc" />
+<img width="1149" height="329" alt="Screenshot 2026-12-13 at 18 01 07" src="https://github.com/user-attachments/assets/6cb1a9f8-051a-4087-b099-71fa1aaee587" />
+<img width="514" height="464" alt="Screenshot 2026-12-13 at 17 59 01" src="https://github.com/user-attachments/assets/9c3b9439-c828-4c74-a486-12b7461a4efe" />
+<img width="1440" height="519" alt="Screenshot 2026-12-13 at 17 49 40" src="https://github.com/user-attachments/assets/56f6b31f-8516-4b3e-b182-7b79d434c4f4" />
+<img width="1440" height="779" alt="Screenshot 2026-12-13 at 17 47 58" src="https://github.com/user-attachments/assets/fc63fd1b-084c-4872-8d89-3967d1546d06" />
+
+
+
 **Retrospect 2**
 <img width="2484" height="1784" alt="CamScanner 11-12-2026 11 42(1)_1" src="https://github.com/user-attachments/assets/783b4173-fa42-4b0a-88cb-4a7b45cbd7c4" />
 <img width="2628" height="1872" alt="CamScanner 11-12-2026 11 42_1" src="https://github.com/user-attachments/assets/3c2abc02-d107-4f0e-b4e6-9faa36291268" />
