@@ -17,11 +17,11 @@ html {
   color-scheme: light dark;
   --background: ;
   --color: ;
-  --floor: ;
+  --floor: #f9d4e0;
   font-family: system-ui;
   --bg-invalid: lightpink;
   --bg-valid: yellow;
-  --highlight-valid: green;
+  --highlight-valid: rgb(0, 0, 0);
   --highlight-invalid: deeppink;
 }
 @media (prefers-color-scheme: dark) {
@@ -29,36 +29,140 @@ html {
     color-scheme: dark;
     --background: ;
     --color: ;
-    --floor: ;
+    --floor: #932942;
+  }
+}
+header {
+  display: flex; /* felxbox*/
+  flex-direction: column; /*elemnten onder elkaar*/
+  align-items: center;
+  text-align: center;
+  padding: 0.5rem; /*binnen ruimte*/
+  margin: 0; /*buiten ruimte*/
+  gap: 0.2rem; /*tussen ruimte*/
+  position: relative;
+}
+.skip {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden; /*overloop verborgen*/
+}
+.skip:focus {
+  position: static;
+  width: auto;
+  height: auto;
+}
+nav {
+  position: absolute;
+  top: 1rem; /*waar een element wordt geplaatst*/
+  right: 2rem;
+}
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none; /*geen bolletjes*/
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 768px) {
+  nav {
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+  }
+}
+
+header h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+  line-height: 1.1; /*verticale afstand tussen tekstregels*/
+  margin-block-start: -0.5rem;
+  margin-block-end: 0;
+}
+/*om website aan te passen voor grotere schermen*/
+@media (min-width: 768px) {
+  header {
+    padding-top: 0;
+    margin-top: 0;
+    width: 100vw; /*de volledige breedte van het browservenster*/
+  }
+  header h1 {
+    font-size: 2rem;
+    padding: 0;
+    margin: 0;
+    margin-top: 0;
+  }
+  main {
+    width: max-content; /*gebruikt de breedte die de inhoud nodig heeft*/
+  }
+}
+.logo {
+  display: block; /*begint op een nieuw regel*/
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+  margin-bottom: -1rem;
+  margin-top: -1rem;
+}
+.logo img {
+  width: 150px;
+  height: auto; /*de hoogte automatisch wordt aangepast aan de breedte*/
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 768px) {
+  .logo {
+    margin-bottom: -3rem;
+    margin-top: -2rem;
+  }
+
+  .logo img {
+    width: 250px;
   }
 }
 /**************************
 * MARK: Algemene Styling
 **************************/
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 3rem;
+  display: grid; /*staat voor rijen en kolommen*/
+  grid-template-columns: repeat(
+    2,
+    1fr
+  ); /*2 kolommen 1fr geeft iedere kolom 1 fractie (een gelijk deel) van de beschikbare ruimte*/
+  gap: 2rem;
 }
-@media (min-width: 768px) {
-  .gallery {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-@media (min-width: 1024px) {
-  .gallery {
-    grid-template-columns: repeat(6, 1fr);
-  }
+.gallery article {
+  min-width: 0;
 }
 .gallery img {
   width: 100%;
   height: auto;
+  display: block;
 }
-.gallery img:nth-child(even) {
-  margin-top: 2rem;
-}
-.gallery img:nth-child(5) {
-  transform: translateY(-100px);
+
+@media (min-width: 768px) {
+  .gallery {
+    display: flex;
+    flex-wrap: nowrap; /*elementen niet naar een nieuwe regel mogen gaan*/
+    gap: 4rem;
+    width: max-content;
+    align-items: center;
+    padding: 1rem 2rem; /*1rem ruimte van de onder en boven kant 2rem linkere en rechte kant*/
+  }
+  .gallery article {
+    flex: 0 0 250px; /*niet groter niet kleiner blijf 250px*/
+  }
+  .gallery img {
+    width: 100%;
+    height: auto;
+  }
 }
 *,
 *::after,
@@ -72,24 +176,73 @@ img {
 
 body {
   font-family: "Classic Fairy", system-ui;
-  background-color: var(--background);
-  color: var(--color);
   background-image: light-dark(
-    url(../images/licht-achter2.png),
-    url(../images/dark-achter.png)
+    url(../images/achtergrond-licht.png),
+    url(../images/achtergrond-donker.png)
   );
-  min-height: 100vh;
-  background-size: contain;
-  max-width: 100%;
+  background-size: 100% auto; /*de afbeelding wordt even breed als het scherm + hoogte schaalt automatisch mee*/
+  background-position: center top;
+  background-attachment: scroll;
+  background-repeat: repeat-y; /*Afbeelding wordt verticaal herhaald.*/
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 768px) {
+  body {
+    width: max-content;
+    min-width: 100%;
+    background-repeat: repeat-x; /*horizontaal wordt herhaald*/
+  }
 }
 
 .wall-bottom {
   width: 100%;
-  height: 220px;
-  background-image: url("../images/wall-bottom.png");
-  background-size: auto 100%;
-  background-position: bottom;
-  background-repeat: repeat-x;
+  height: 180px;
+  position: relative;
+  background-image: light-dark(
+    url(../images/ondermuurlicht.png),
+    url(../images/ondermuurdonker.png)
+  );
+  background-size: auto 180px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: var(--floor);
+}
+@media (min-width: 768px) {
+  .wall-bottom {
+    height: 250px;
+    background-size: auto 250px;
+    background-position: left bottom;
+    background-repeat: repeat-x;
+    width: 100%;
+  }
+}
+
+/*de vloer*/
+.wall-bottom::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  background-color: var(--floor);
+}
+
+.contact-icon {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  border: none;
+  background: none;
+  padding: 0;
+  margin-bottom: 10px;
+  cursor: pointer; /*laat de bezoeker zien dat een element aanklikbaar is*/
+  z-index: 10;
+}
+.contact-icon img {
+  width: 150px;
+  height: auto;
 }
 form {
   max-width: 30em;
