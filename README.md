@@ -22,6 +22,14 @@ Mijn ideale regelafstand is 1.5em. Zo heeft de tekst genoeg ruimte en blijft het
 3-Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
 Ik zou de grootte gebruiken, omdat je een ander gevoel krijgt als een letter of woord groter is dan de rest. Het trekt sneller de aandacht en laat belangrijke informatie opvallen.
 
+**Songtekst schets**
+<img width="2356" height="1668" alt="CamScanner 15-12-2026 18 24_1" src="https://github.com/user-attachments/assets/a1cdcef3-6a97-46d8-ab7a-56dcab43e906" />
+<img width="2472" height="1736" alt="CamScanner 15-12-2026 18 09_1" src="https://github.com/user-attachments/assets/10a50791-56b6-4d1a-a13b-63fd7ec6162c" />
+
+Ik vind de laatste schets het beste bij het liedje passen. De woorden vormen samen een geheel en bewegen op een manier die goed aansluit bij het gevoel en de sfeer van het liedje.
+
+Als liedje heb ik *Freezing* gekozen, omdat dit het beste bij mijn Digital Gardenconcept past. Mijn Digital Garden heeft een museumachtige uitstraling en voelt elegant en rustig aan. Daarom vind ik dat dit liedje goed bij het ontwerp past.
+
 
 **Checkout weekend planning**
 - Alle practica afronden.
