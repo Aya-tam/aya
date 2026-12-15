@@ -1,7 +1,25 @@
 **Checkout**
-1-Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. 
-2-Wat is jouw ideale regellengte (measure)? Leg uit waarom. 1.5em standaard
-3-Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? ik zou de grootte gebruike, want je krijgt een andere gevoel als een letter of een woord groter is dan de andere.
+1-Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension.
+- Kerning: Ruimte tussen twee specifieke letters.
+- Tracking: Ruimte tussen alle letters van een tekst.
+- Leading: Ruimte tussen tekstregels.
+- Flush-left: Tekst links uitgelijnd.
+- Flush-right: Tekst rechts uitgelijnd.
+- Centered: Tekst in het midden uitgelijnd.
+- Justified: Tekst aan beide kanten recht uitgelijnd.
+- Indent: Een inspringing aan het begin van een alinea.
+- Outdent: Tekst die buiten de normale uitlijning springt.
+- Modular scale: Vaste verhoudingen gebruiken voor verschillende tekstgroottes.
+- Movable type: Druktechniek met losse letters die opnieuw gebruikt kunnen worden.
+- Focuspunt: Het onderdeel dat als eerste de aandacht trekt.
+- Vijf soorten contrast: Grootte, kleur, vorm, richting en textuur.
+- Spatial tension: Spanning die ontstaat door de plaatsing en afstand tussen elementen.
+
+2-Wat is jouw ideale regellengte (measure)? Leg uit waarom.
+Mijn ideale regelafstand is 1.5em. Zo heeft de tekst genoeg ruimte en blijft het prettig leesbaar.
+
+3-Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
+Ik zou de grootte gebruiken, omdat je een ander gevoel krijgt als een letter of woord groter is dan de rest. Het trekt sneller de aandacht en laat belangrijke informatie opvallen.
 
 **Practicum toegankelijkheid**
 <img width="257" height="188" alt="Screenshot 2026-12-13 at 18 43 30" src="https://github.com/user-attachments/assets/89a5410f-8f67-48d4-b6a3-09c9f64125b7" />
