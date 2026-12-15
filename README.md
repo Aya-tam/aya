@@ -1,3 +1,8 @@
+**Eerste opzet - songtekst**
+
+<img width="497" height="671" alt="Screenshot 2026-12-15 at 20 22 43" src="https://github.com/user-attachments/assets/55998eec-253a-4d5f-af7b-989fbf0c2998" />
+
+
 **Checkout 14-12**
 
 1-Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension.
