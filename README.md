@@ -1,4 +1,5 @@
 **Checkout**
+
 1-Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension.
 - Kerning: Ruimte tussen twee specifieke letters.
 - Tracking: Ruimte tussen alle letters van een tekst.
