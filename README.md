@@ -1,4 +1,4 @@
-**Checkout**
+**Checkout 14-12**
 
 1-Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension.
 - Kerning: Ruimte tussen twee specifieke letters.
@@ -22,6 +22,11 @@ Mijn ideale regelafstand is 1.5em. Zo heeft de tekst genoeg ruimte en blijft het
 3-Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?
 Ik zou de grootte gebruiken, omdat je een ander gevoel krijgt als een letter of woord groter is dan de rest. Het trekt sneller de aandacht en laat belangrijke informatie opvallen.
 
+
+**Checkout weekend planning**
+- Alle practica afronden.
+- Mijn README controleren en kijken of alles erin staat.
+- Schetsen maken van hoe mijn formulier eruit kan zien.
 **Practicum toegankelijkheid**
 <img width="257" height="188" alt="Screenshot 2026-12-13 at 18 43 30" src="https://github.com/user-attachments/assets/89a5410f-8f67-48d4-b6a3-09c9f64125b7" />
 <img width="1145" height="628" alt="Screenshot 2026-12-13 at 18 40 01" src="https://github.com/user-attachments/assets/b4d33ff0-0e3c-4742-9a8e-b8aca7d15400" />
