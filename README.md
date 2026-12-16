@@ -36,6 +36,10 @@ Ik vind de laatste schets (10) het beste bij het liedje passen. De woorden vorme
 Als liedje heb ik *Freezing* gekozen, omdat dit het beste bij mijn Digital Gardenconcept past. Mijn Digital Garden heeft een museumachtige uitstraling en voelt elegant en rustig aan. Daarom vind ik dat dit liedje goed bij het ontwerp past.
 
 
+**Formulier schetsen**
+<img width="1800" height="2848" alt="CamScanner 16-12-2026 15 20_1" src="https://github.com/user-attachments/assets/39d16256-b295-4fe8-b17e-3395f97c80b7" />
+
+
 **Checkout weekend planning**
 - Alle practica afronden.
 - Mijn README controleren en kijken of alles erin staat.
