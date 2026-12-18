@@ -1,3 +1,10 @@
+**Feedback docenten + klasgenoten**
+1-Meer witruimte aan de rand van de contact formulier
+2-Een gradient toevoegen aan de vloer
+3-Bij het hoveren over de schilderijen een schaduweffect toevoegen en de schilderijen iets vergroten
+4-Een korte beschrijving van het schilderij zichtbaar maken bij het hoveren, of eventueel naast het schilderij plaatsen
+5-Schermanimatie kan met Javascript
+
 **Eerste opzet - songtekst**
 
 <img width="497" height="671" alt="Screenshot 2026-12-15 at 20 22 43" src="https://github.com/user-attachments/assets/55998eec-253a-4d5f-af7b-989fbf0c2998" />
