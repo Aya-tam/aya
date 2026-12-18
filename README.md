@@ -1,4 +1,5 @@
 **Feedback docenten + klasgenoten**
+
 1-Meer witruimte aan de rand van de contact formulier
 2-Een gradient toevoegen aan de vloer
 3-Bij het hoveren over de schilderijen een schaduweffect toevoegen en de schilderijen iets vergroten
