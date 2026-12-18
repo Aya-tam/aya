@@ -1,3 +1,5 @@
+
+
 **Feedback docenten + klasgenoten**
 
 - Meer witruimte aan de rand van de contact formulier
@@ -15,6 +17,8 @@ Ik vond het leuk om mee te doen aan de workshop. Ik heb meer geleerd over SVG's 
 
 <img width="497" height="671" alt="Screenshot 2026-12-15 at 20 22 43" src="https://github.com/user-attachments/assets/55998eec-253a-4d5f-af7b-989fbf0c2998" />
 
+**Contactformulier**
+<img width="1440" height="779" alt="Screenshot 2026-12-17 at 21 34 07" src="https://github.com/user-attachments/assets/efc45d44-1147-4f0f-9a04-7acb8dfb61bc" />
 
 **Checkout 14-12**
 
