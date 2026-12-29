@@ -1,3 +1,5 @@
+**Practirum Typografie**
+<img width="497" height="352" alt="Screenshot 2026-12-29 at 17 38 39" src="https://github.com/user-attachments/assets/503b2822-65e7-4e23-92f3-bcb27d101db9" />
 
 
 **Feedback docenten + klasgenoten**
@@ -61,6 +63,7 @@ Als liedje heb ik *Freezing* gekozen, omdat dit het beste bij mijn Digital Garde
 - Alle practica afronden.
 - Mijn README controleren en kijken of alles erin staat.
 - Schetsen maken van hoe mijn formulier eruit kan zien.
+
 **Practicum toegankelijkheid**
 <img width="257" height="188" alt="Screenshot 2026-12-13 at 18 43 30" src="https://github.com/user-attachments/assets/89a5410f-8f67-48d4-b6a3-09c9f64125b7" />
 <img width="1145" height="628" alt="Screenshot 2026-12-13 at 18 40 01" src="https://github.com/user-attachments/assets/b4d33ff0-0e3c-4742-9a8e-b8aca7d15400" />
