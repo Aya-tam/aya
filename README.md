@@ -1,3 +1,7 @@
+**Practicum Variabele fonts**
+- Normale fonts: Voor iedere dikte (Regular, Bold, Light) heb je een apart fontbestand nodig. (1 of 2 varianten)
+- Variabele fonts: Eén fontbestand bevat meerdere diktes en soms ook verschillende breedtes. (4 of meer varianten)
+
 **Practirum Typografie**
 
 
