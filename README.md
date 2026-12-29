@@ -1,4 +1,8 @@
 **Practirum Typografie**
+<img width="262" height="255" alt="Screenshot 2026-12-29 at 17 51 10" src="https://github.com/user-attachments/assets/5b22c607-9534-4472-ade5-a2b9df1c12ae" />
+<img width="258" height="258" alt="Screenshot 2026-12-29 at 17 51 00" src="https://github.com/user-attachments/assets/d2015dc1-a2e9-483e-8a12-3f3d217ddba6" />
+<img width="514" height="719" alt="Screenshot 2026-12-29 at 17 42 00" src="https://github.com/user-attachments/assets/ee3e9963-e0dc-41e9-939e-d56ccc319dbe" />
+
 <img width="497" height="352" alt="Screenshot 2026-12-29 at 17 38 39" src="https://github.com/user-attachments/assets/503b2822-65e7-4e23-92f3-bcb27d101db9" />
 
 
