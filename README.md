@@ -1,4 +1,10 @@
 **Practicum Variabele fonts**
+Oefening 1
+<img width="591" height="788" alt="Screenshot 2026-12-30 at 17 58 44" src="https://github.com/user-attachments/assets/45a86524-d8ce-45d7-bc7d-f66ba170a6ad" />
+<img width="609" height="407" alt="Screenshot 2026-12-30 at 17 58 23" src="https://github.com/user-attachments/assets/96eaa039-3396-4087-8800-a22d89f806ff" />
+<img width="678" height="452" alt="Screenshot 2026-12-30 at 17 49 49" src="https://github.com/user-attachments/assets/5b629a20-e773-4674-ae53-910eda9fc694" />
+<img width="754" height="622" alt="Screenshot 2026-12-30 at 17 43 44" src="https://github.com/user-attachments/assets/b7a47e44-8ef3-4281-9b27-f66db54bd2da" />
+
 - Normale fonts: Voor iedere dikte (Regular, Bold, Light) heb je een apart fontbestand nodig. (1 of 2 varianten)
 - Variabele fonts: Eén fontbestand bevat meerdere diktes en soms ook verschillende breedtes. (4 of meer varianten)
 
