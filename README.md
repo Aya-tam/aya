@@ -1,6 +1,8 @@
 **Practicum Variabele fonts**
 
+Ik vond het superinteressant om met letters te kunnen spelen en ze te animeren. Ik wist nog niet dat dit allemaal mogelijk was. Door dit practicum heb ik meer geleerd over fonts en ontdekt wat je er allemaal mee kunt maken :)).
 Oefening 3
+
 <img width="542" height="729" alt="Screenshot 2026-12-30 at 18 51 16" src="https://github.com/user-attachments/assets/18c6c675-456a-4b01-ba49-400e6cda28d2" />
 <img width="628" height="758" alt="Screenshot 2026-12-30 at 18 51 00" src="https://github.com/user-attachments/assets/1282da41-9644-4346-804b-c5a9a04c9f86" />
 
