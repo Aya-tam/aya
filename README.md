@@ -1,5 +1,7 @@
 <img width="1440" height="777" alt="Screenshot 2026-12-31 at 00 29 00" src="https://github.com/user-attachments/assets/cefb8514-7eff-4418-96d6-02f06660f110" />
 Ik heb titels en beschrijvingen toegevoegd aan de schilderijen. Ook heb ik de Arabische titels toegevoegd, omdat ik mijn schilderijen eerder al Arabische namen had gegeven.
+
+
 **Light/dark mode**
 
 Voor de light/dark mode wilde ik een kroonluchter gebruiken. Daarom heb ik zelf een illustratie gemaakt. Mijn inspiratie kwam van deze website: https://createmyidea.nl/. Daar gebruikte ze ook een kroonluchter. Ik vond dit goed passen bij mijn website, omdat het een museumwebsite is. Ik wilde hiermee juist een elegante, maar ook leuke uitstraling geven.
