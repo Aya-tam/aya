@@ -1,6 +1,11 @@
 **Practicum Variabele fonts**
 
+Oefening 3
+<img width="542" height="729" alt="Screenshot 2026-12-30 at 18 51 16" src="https://github.com/user-attachments/assets/18c6c675-456a-4b01-ba49-400e6cda28d2" />
+<img width="628" height="758" alt="Screenshot 2026-12-30 at 18 51 00" src="https://github.com/user-attachments/assets/1282da41-9644-4346-804b-c5a9a04c9f86" />
+
 Oefening 2
+
 <img width="433" height="704" alt="Screenshot 2026-12-30 at 18 31 45" src="https://github.com/user-attachments/assets/19ff3f03-92c1-4a7d-bed7-a5e3ef582aab" />
 <img width="619" height="749" alt="Screenshot 2026-12-30 at 18 31 34" src="https://github.com/user-attachments/assets/2620ea46-4786-480f-84aa-1adba546a35d" />
 
