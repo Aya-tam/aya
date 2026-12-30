@@ -1,12 +1,12 @@
 **Light/dark mode**
+
+
 Voor de light/dark mode wilde ik een kroonluchter gebruiken. Daarom heb ik zelf een illustratie gemaakt. Mijn inspiratie kwam van deze website: https://createmyidea.nl/. Daar gebruikte ze ook een kroonluchter. Ik vond dit goed passen bij mijn website, omdat het een museumwebsite is. Ik wilde hiermee juist een elegante, maar ook leuke uitstraling geven.
 
-Alleen vond ik het lastig om een knop te maken waarmee bezoekers met een<img width="854" height="698" alt="Screenshot 2026-12-30 at 21 07 42" src="https://github.com/user-attachments/assets/127dc229-8001-4e5f-9fa9-a11862831c10" />
+Alleen vond ik het lastig om een knop te maken waarmee bezoekers met een klik kunnen wisselen tussen light en dark mode. Daarom ben ik eerst zelf op zoek gegaan naar uitleg, maar ik kon geen duidelijke uitleg vinden over hoe je dit met een klik kunt maken. Daarna heb ik AI gevraagd om mij hierbij te helpen. <img width="854" height="698" alt="Screenshot 2026-12-30 at 21 07 42" src="https://github.com/user-attachments/assets/127dc229-8001-4e5f-9fa9-a11862831c10" />
 <img width="829" height="653" alt="Screenshot 2026-12-30 at 21 07 02" src="https://github.com/user-attachments/assets/b60e729b-b707-4b90-907e-d03c51509fe3" />
 <img width="187" height="176" alt="Screenshot 2026-12-30 at 20 59 52" src="https://github.com/user-attachments/assets/5b251865-8e12-409f-888b-6e3973a62cb8" />
 <img width="175" height="187" alt="Screenshot 2026-12-30 at 20 59 46" src="https://github.com/user-attachments/assets/966ddbc6-77ff-42df-b2e1-86dcc8af969c" />
- klik kunnen wisselen tussen light en dark mode. Daarom ben ik eerst zelf op zoek gegaan naar uitleg, maar ik kon geen duidelijke uitleg vinden over hoe je dit met een klik kunt maken. Daarna heb ik AI gevraagd om mij hierbij te helpen.
-
 **Practicum Variabele fonts**
 
 Ik vond het superinteressant om met letters te kunnen spelen en ze te animeren. Ik wist nog niet dat dit allemaal mogelijk was. Door dit practicum heb ik meer geleerd over fonts en ontdekt wat je er allemaal mee kunt maken :)).
