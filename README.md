@@ -1,3 +1,6 @@
+**Light/dark mode**
+
+
 **Practicum Variabele fonts**
 
 Ik vond het superinteressant om met letters te kunnen spelen en ze te animeren. Ik wist nog niet dat dit allemaal mogelijk was. Door dit practicum heb ik meer geleerd over fonts en ontdekt wat je er allemaal mee kunt maken :)).
