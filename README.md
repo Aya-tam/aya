@@ -1,3 +1,5 @@
+Gradient: https://cssgradient.io/blog/how-to-create-a-gradient-background/
+
 <img width="1440" height="777" alt="Screenshot 2026-12-31 at 00 29 00" src="https://github.com/user-attachments/assets/cefb8514-7eff-4418-96d6-02f06660f110" />
 Ik heb titels en beschrijvingen toegevoegd aan de schilderijen. Ook heb ik de Arabische titels toegevoegd, omdat ik mijn schilderijen eerder al Arabische namen had gegeven.
 
